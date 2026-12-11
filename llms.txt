@@ -1,0 +1,13 @@
+# Water Sports Guide SEO/GEO information
+# Site: https://watersports.techpawz.com/
+
+## Site topic
+Explore water sports destinations, gear guides, and safety tips. Your English-language guide to kayaking, surfing, and diving.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
